@@ -1,0 +1,117 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   background: #111;
+   color: white;
+}
+
+header {
+   height: 100vh;
+   background: url(https://img.goodfon.ru/original/1920x1080/9/5e/priroda-eli-gory.jpg);
+}
+
+nav {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px 60px;
+}
+
+nav ul {
+   display: flex;
+   list-style: none;
+   gap: 30px;
+}
+
+nav a {
+   color: white;
+   text-decoration: none;
+}
+
+.hero {
+   height: 80%;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+}
+
+.hero h1 {
+   font-size: 70px;
+   margin-bottom: 20px;
+}
+
+.hero p {
+   max-width: 500px;
+   margin-bottom: 20px;
+}
+
+.hero button {
+   padding: 12px 30px;
+   background: #16a34a;
+   border: none;
+   color: white;
+   font-size: 16px;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+.t {
+   padding: 80px 100px;
+   text-align: center;
+   background: #1a1a1a;
+}
+
+.cards {
+   display: flex;
+   gap: 30px;
+   margin-top: 40px;
+   justify-content: center;
+   flex-wrap: wrap;
+   background: url(https://winncom.ua/wp-content/uploads/2022/05/c-dustin-K-Iog-Bqf8E-unsplash.jpg);
+}
+
+.card {
+   background: #2a2a2a;
+   padding: 20px;
+   width: 250px;
+   border-radius: 10px;
+}
+
+.card img {
+   width: 100%;
+   border-radius: 8px;
+   margin-bottom: 10px;
+}
+
+.card button {
+   margin-top: 10px;
+   padding: 8px 15px;
+   background: #444;
+   border: none;
+   color: white;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+.ab {
+   padding: 100px;
+   background: url(https://hq-wallpapers.ru/wallpapers/1/hq-wallpapers_ru_nature_531_1920x1200.jpg);
+}
+
+.w2 {
+   font-weight: 275;
+
+   font-size: 32px;
+
+
+
+   line-height: 100%;
+
+
+}
